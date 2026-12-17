@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="format-detection" content="telephone=no,email=no,address=no">
 <meta name="theme-color" content="#071f24">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-qVr+cTfUesDC8rRnDZS2LLVc61XWXqPmbDcMDqIgBI0=' 'sha256-GCfUCnJe6XeP7o38T5FMfcfWSeXluKmyI/Mrn29dzBg='; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-GWS5AtN0wdf4gSAHU/R3LXgIzFCyDPRXx+/mKE9UAWc=' 'sha256-3ysF2/YD6X1qby67hSVfRHehc+QSFCetdfRVaZinH/k='; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:,">
 <title>山巅试剑 · 受邀试玩</title>
 <style>
@@ -63,7 +63,7 @@ body:has(#bar:not([hidden])) .stars{transform-origin:80px 80px;animation:turn 22
 </header>
 <section>
 <p id="status" role="status" aria-live="polite">正在核对邀请…</p>
-<div id="bar" hidden><i id="fill"></i></div><p id="hint" hidden>首次载入约 8 MB。<br>入山后单指拖动，松手停步。</p>
+<div id="bar" hidden><i id="fill"></i></div><p id="hint" hidden>单指拖动走位，松手停步。<br>入山后自动载入高清画面和配乐。</p>
 <div id="manual" hidden>
 <label for="pass">完整邀请链接或邀请码</label>
 <input id="pass" type="text" enterkeyhint="go" inputmode="url" placeholder="粘贴完整邀请链接" maxlength="1024" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
@@ -76,7 +76,7 @@ body:has(#bar:not([hidden])) .stars{transform-origin:80px 80px;animation:turn 22
 <script>
 (()=>{
 'use strict';
-const parts=[["scroll-5c1c84b6e13fa49a-0.bin",480000,0,"17ac3dcdaee016a0bc6a44d7a9e6bf29464bcf135fc07bcdd882021b3772278b"],["scroll-5c1c84b6e13fa49a-1.bin",480000,480000,"67130307947973f612201eb931c586b065536067602bbdf15af857529a10f56e"],["scroll-5c1c84b6e13fa49a-2.bin",480000,960000,"b9f79e9be298e17fa579d6cd1dd09095da26119d6058ce8fe15b4d1461d1f762"],["scroll-5c1c84b6e13fa49a-3.bin",480000,1440000,"4909a91d40b12c98004916fc9fe0eaf2a757b9ae298a7573e498165968bdc67c"],["scroll-5c1c84b6e13fa49a-4.bin",480000,1920000,"580ffa690f541b3754f42a0ef653e968a134479d5adb24f8b440e2165d655c53"],["scroll-5c1c84b6e13fa49a-5.bin",480000,2400000,"f10d377ef4d5fe7eb5ae2d478c89f8193da6bb95c6a3c5930dd4e2d5e096f2da"],["scroll-5c1c84b6e13fa49a-6.bin",480000,2880000,"677f292861d4d1dfe32dc125986b46e7729aef223fb80e86bf49c4c0141dc9c5"],["scroll-5c1c84b6e13fa49a-7.bin",480000,3360000,"54903b614ae07e0773cfdc5b78f28a413c74f0c82576cd52fc97695a0c72685d"],["scroll-5c1c84b6e13fa49a-8.bin",480000,3840000,"483e9d56f265b200d7c445bf23617d1961c0fab37124e1c01b4e7c960a3a52c5"],["scroll-5c1c84b6e13fa49a-9.bin",480000,4320000,"94539e593a0dd613052eba9fb03d9ae55de83348f3ebb1e893501f694a00a073"],["scroll-5c1c84b6e13fa49a-10.bin",480000,4800000,"34f987894a090ab4fed8b243de40f320c337559e44a250076be953d1b73eb0d3"],["scroll-5c1c84b6e13fa49a-11.bin",480000,5280000,"b3920467fc3d6c0900d943a373f81f07bb84b57fe48ddf3770c4e4ec6ee77451"],["scroll-5c1c84b6e13fa49a-12.bin",480000,5760000,"7631a6c89b714a18bbb6c717dfdc1e70bf761f0e1dc80cde3e6483a18e2ef30d"],["scroll-5c1c84b6e13fa49a-13.bin",480000,6240000,"57ac5714127347161792c5681360caadc318b073f3f9a6411d7dbe6528bc7ee9"],["scroll-5c1c84b6e13fa49a-14.bin",480000,6720000,"e52936e0be0d3212632ec3b4e2807acad3381a6a917280b13055c8524d3cd4f9"],["scroll-5c1c84b6e13fa49a-15.bin",480000,7200000,"c3b8e8117f6a857c4534d025455a4432fb2fc3b04f8778c4a14ce027ab75f576"],["scroll-5c1c84b6e13fa49a-16.bin",382687,7680000,"c7e11178042e55dd4d3fca89cd692dc6aac774806c6c22250c618f9d36717397"]],expected='948fdf1c174c06eda9e4edc7305cb5cf',sum='b21c42dbd724e83553246f4b58f2cae254fd38c31f1786fc12ddf6add6918f4d';
+const fast=[["scroll-ccccab2e94a79391-0.bin",140937,0,"1feca40547188405ff10917e4d80517bbc95a42da324c52fb33e90b9cbbe1c3c"],["scroll-ccccab2e94a79391-1.bin",140937,140937,"d0a9a287918b37d8754e31799df6f5b34f7829b72e36617a230a8b437588804c"],["scroll-ccccab2e94a79391-2.bin",140937,281874,"eb895bd19c42ad41225d49028b20b12baac86544bed597260e1de03fd9c3fc69"],["scroll-ccccab2e94a79391-3.bin",140935,422811,"27ed03bb59a5867989e66945ef9688015243075724c3d3f89992ece81660533c"]],classic=[["scroll-478bf84f0fcd211b-4.bin",897235,0,"478bf84f0fcd211b6f1c7454099faf70a48ebc9a973191e05ff8bec649842807"]],expected='948fdf1c174c06eda9e4edc7305cb5cf',sum='f95c5b9a33961ef4204767dc1721990c077a03f7338c371826b863ed3a7a5a98';
 const by=id=>document.getElementById(id),box=by('manual'),bar=by('bar'),status=by('status'),input=by('pass'),retry=by('retry');
 let busy=false;
 const text=s=>{status.textContent=s};
@@ -95,22 +95,6 @@ function clean(raw){
 const hex=a=>Array.from(new Uint8Array(a),x=>x.toString(16).padStart(2,'0')).join('');
 const digest=async x=>hex(await crypto.subtle.digest('SHA-256',x));
 const decode64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='),ch=>ch.charCodeAt(0));
-function as64(bytes){
- let s='';
- for(let at=0;at<bytes.length;at+=24576)s+=btoa(String.fromCharCode(...bytes.subarray(at,at+24576)));
- return s
-}
-function expand(buf){
- const view=new DataView(buf),bytes=new Uint8Array(buf),decode=new TextDecoder('utf-8',{fatal:true}),sections=[];
- let k=0;
- while(k<bytes.length){
-  const type=bytes[k++],n=view.getUint32(k,false);k+=4;
-  if(k+n>bytes.length||type>1)throw Error('format');
-  const chunk=bytes.subarray(k,k+n);k+=n;
-  sections.push(type===1?as64(chunk):decode.decode(chunk))
- }
- return sections.join('')
-}
 async function unlock(raw){
  if(busy)return;
  let s=clean(raw);
@@ -127,6 +111,8 @@ async function unlock(raw){
   code.fill(0);
   if(clean(location.hash)!==s){try{history.replaceState(null,'',location.pathname+location.search+'#'+s)}catch{}}
   s='';
+  let gzip=false;try{gzip=!!(typeof DecompressionStream==='function'&&typeof Response==='function'&&typeof ReadableStream==='function'&&typeof ReadableStream.prototype.pipeThrough==='function'&&new DecompressionStream('gzip')&&new Response('x').body)}catch{}
+  const parts=gzip?fast:classic;
   const size=parts.reduce((total,p)=>total+p[1],0),data=new Uint8Array(size);
   const done=new Set(),got=parts.map(()=>0);
   let last=-1;
@@ -135,7 +121,7 @@ async function unlock(raw){
    if(v===last)return;
    last=v;text('正在展开画卷　'+v+'%');progress(.04+.0089*v)
   }
-  by('hint').hidden=false;report();
+  by('hint').innerHTML='开局约 '+Math.ceil(size/1000)+' KB，高清画面与配乐随后载入。<br>入山后单指拖动，松手停步。';by('hint').hidden=false;report();
   // Keep one version of each encrypted part. Verify every read against this release. Storage may be blocked, missing or full.
   // Cached data is never used until the current invitation has passed the gate.
   async function quick(work,ms=570){
@@ -225,12 +211,16 @@ async function unlock(raw){
   }
   store?.close();by('hint').hidden=true;
   text('正在解锁…');progress(.96);
-  const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.subarray(0,12),tagLength:128},key,data.subarray(12));
+  let plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.subarray(0,12),tagLength:128},key,data.subarray(12));
+  if(gzip){
+   const gunzip=new DecompressionStream('gzip');
+   plain=await new Response(new Response(plain).body.pipeThrough(gunzip)).arrayBuffer()
+  }
   if(await digest(plain)!==sum)throw Error('payload');
-  const page=expand(plain);
+  const page=new TextDecoder('utf-8',{fatal:true}).decode(plain);
   if(!page.startsWith('<!doctype html>'))throw Error('invalid');
   progress(1);text('即将入山…');
-  document.open();document.write(page);document.close()
+  document.open();Object.defineProperty(window,'__hsVideoKey',{value:key,configurable:true});document.write(page);document.close()
  }catch{show('载入未完成。请检查网络，或在系统浏览器中重新打开完整链接。',true)}
 }
 by('unlock').onclick=()=>unlock(input.value);
